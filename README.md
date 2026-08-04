@@ -1,6 +1,6 @@
-Natural Gas Price Prediction — Applied Project
+Natural Gas Price Prediction Applied Project
 
-Imperial College London, MSc FinTech — Applied Project Due: 26 August 2026
+Imperial College London, MSc FinTech Applied Project Due: 26 August 2026
 
 Overview
 
